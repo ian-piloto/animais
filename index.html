@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animais</title>
+    <link rel="stylesheet" href="./_css/style.css">
+</head>
+
+<body>
+
+    <div class="image-container">
+        <img src="" alt="" id="altera" onmouseover="(this)" onmouseout="(this)" width="400px">
+    </div>
+    <br><br>
+    <button type="button" id="cat" onclick="image('gato')">Visualizar Gato</button>
+    <button type="button" id="dog" onclick="image('cachorro')">Visualizar Cachorro</button>
+    <button type="button" id="bird" onclick="image('passaro')">Visualizar Pássaro</button>
+    <script>
+        function image(animal) {
+            var imagem = document.getElementById("altera");
+
+            if (animal == 'gato') {
+                imagem.src = ("./_imagens/gato.jpg")
+            }
+            if (animal == "cachorro") {
+                imagem.src = ("./_imagens/cachorro.jpg")
+            }
+            if (animal == "passaro") {
+                imagem.src = ("./_imagens/pássaro.jpg")
+            }
+
+        }
+    </script>
+</body>
+
+</html>
