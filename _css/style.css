@@ -18,14 +18,20 @@
 #cat{
     background-color: lightcoral;
     border: 2px solid pink;
+    border-radius: 10px;
+    width: 150px;
 }
 #dog{
     background-color: rgb(117, 0, 0);
     border: 2px solid rgb(0, 0, 0);
     color: white;
+    border-radius: 10px;
+    width: 150px;
 }
 #bird{
     background-color: rgb(255, 0, 0);
     border: 2px solid rgb(255, 230, 0);
     color: white;
+    border-radius: 10px;
+    width: 150px;
 }
